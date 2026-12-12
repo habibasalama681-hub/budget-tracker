@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Daily Tasks & Budget Tracker</h1>
+        <div>
+           <p id="totalExpense">total expense:0.00</p>
+           <p id="totalTask">total expense:0</p>
+        </div>
+        
+    </header>
+    <main>
+        <div class="item">
+            <h1>Add New Item</h1>
+            <form id="itemForm">
+                <label for="task">Task or Expense Name</label><br><br>
+                <input type="text" id="task" name="task" placeholder="e.g.,University Books"><br><br>
+                <label for="amount">Amount(EGP)</label><br><br>
+                <input type="number" id="amount" name="amount" step="0.01" placeholder="0.00" required><br><br>
+                <label for="category">Category</label><br><br>
+                <input type="text" id="category" name="category" placeholder="study,food,transport,fun" required><br><br>
+                <button type="submit">Add Item</button>
+            </form>
+        </div>
+        <div class="list">
+            <h1>MY List</h1>
+            <input id="search" type="text" placeholder="Search tasks or expenses">
+        <div id="itemList"></div>
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+            
+    
+</body>
+</html>
